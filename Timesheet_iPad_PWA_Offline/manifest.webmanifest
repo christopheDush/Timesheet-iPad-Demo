@@ -1,0 +1,11 @@
+{
+  "name": "Timesheet Management Demo",
+  "short_name": "Timesheet",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f8f8",
+  "theme_color": "#245964",
+  "orientation": "landscape",
+  "description": "Offline demonstration of the approved Timesheet Management tablet interface"
+}
